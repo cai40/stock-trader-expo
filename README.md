@@ -28,6 +28,22 @@ Then:
 2. Scan the QR code from the terminal
 3. Add symbols like `AAPL` or `MSFT`
 
+### iPhone without a Mac/PC
+
+Open the web app in Safari (deployed via GitHub Pages):
+
+**https://cai40.github.io/stock-trader-expo/**
+
+Tap **Share → Add to Home Screen** to pin it like an app.
+
+### Phone with Expo Go (needs a computer once)
+
+```bash
+npx expo start
+```
+
+Scan the QR code with **Expo Go**.
+
 ### Other run targets
 
 ```bash
