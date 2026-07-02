@@ -1,0 +1,23 @@
+{
+  "folders": [
+    {
+      "name": "Stock Trader Expo",
+      "path": "stock-trader-expo"
+    },
+    {
+      "name": "Stock Trader iOS",
+      "path": "stock-trader-ios"
+    },
+    {
+      "name": "Stock Trader CLI",
+      "path": "stock-trader"
+    }
+  ],
+  "settings": {
+    "files.exclude": {
+      "**/node_modules": true,
+      "**/.expo": true,
+      "**/dist": true
+    }
+  }
+}

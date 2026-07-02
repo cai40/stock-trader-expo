@@ -1,0 +1,36 @@
+---
+description: Stock Trader Expo project context for Cursor agents
+alwaysApply: true
+---
+
+# Stock Trader (Expo) — NOT SnoreGuard
+
+This workspace is **stock-trader-expo** (`cai40/stock-trader-expo`).
+
+- **Product:** Expo / React Native stock watchlist, paper trading, SMA signals
+- **Read first:** `MEMO.md`, then `agent.md`
+- **Do not** mix in SnoreGuard code or assume this is the snoreguard repo
+
+## Related repos (separate)
+
+- `cai40/stock-trader` — Python CLI
+- `cai40/stock-trader-ios` — native SwiftUI iPhone app
+- `cai40/snoreguard` — unrelated sleep app; **out of scope**
+
+## Key paths
+
+- `app/` — Expo Router screens
+- `src/context/AppProvider.tsx` — app state
+- `src/services/` — market data, portfolio, strategy
+- `src/storage/persistence.ts` — AsyncStorage
+
+## Commands
+
+```bash
+npm install
+npx expo start        # Expo Go (needs computer)
+npm run web           # browser
+npx tsc --noEmit      # typecheck
+```
+
+Web deploy: GitHub Pages at https://cai40.github.io/stock-trader-expo/

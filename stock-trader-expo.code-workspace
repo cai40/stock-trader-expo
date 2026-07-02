@@ -1,0 +1,15 @@
+{
+  "folders": [
+    {
+      "name": "Stock Trader Expo",
+      "path": "."
+    }
+  ],
+  "settings": {
+    "files.exclude": {
+      "**/node_modules": true,
+      "**/.expo": true,
+      "**/dist": true
+    }
+  }
+}

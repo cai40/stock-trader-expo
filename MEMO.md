@@ -20,5 +20,6 @@ Handover memo for humans and agents resuming work. **Read this first.**
 
 ## Change log (newest first — one line per update)
 
+- `2026-07-02` — Add Cursor workspace files and rules so agents open as stock-trader-expo, not snoreguard.
 - `2026-07-02` — Add GitHub Pages web deploy workflow so the app can be used on iPhone Safari without a Mac/PC.
 - `2026-07-02` — Initial Expo app: watchlist, quotes, charts, paper portfolio, SMA signals, README, agent docs.

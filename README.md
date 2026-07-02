@@ -13,6 +13,30 @@ Related repos:
 - **Portfolio** — cash, equity, holdings, trade history
 - **Local storage** — watchlist and portfolio saved on device
 
+## Open in Cursor (correct project name)
+
+Chats are labeled by the **folder you open**. To stop seeing `snoreguard` on Stock Trader work:
+
+### Option A — Expo app only (recommended)
+
+```bash
+git clone https://github.com/cai40/stock-trader-expo.git
+cd stock-trader-expo
+```
+
+In Cursor: **File → Open Folder** → select the `stock-trader-expo` folder  
+—or double-click **`stock-trader-expo.code-workspace`**
+
+New agents will show **stock-trader-expo**, not snoreguard.
+
+### Option B — All Stock Trader repos
+
+Clone the three repos as siblings, copy `stock-trader.code-workspace` into the parent folder, and open that workspace file in Cursor.
+
+### Cloud Agent
+
+Start a **new Cloud Agent** from https://github.com/cai40/stock-trader-expo (not from snoreguard).
+
 ## Quick start
 
 ```bash
